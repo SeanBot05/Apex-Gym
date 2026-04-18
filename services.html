@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Apex Gym</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+
+  <nav class="navbar fade-in">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="img/apexlogo.png" alt="Apex Gym Logo" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="game.html">Play</a></li>
+      </ul>
+      <a href="#" class="btn-primary nav-btn-join" data-modal-target="modal-join">Join Now</a>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <section id="services" class="section fade-in">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our <span class="text-accent">Services</span></h2>
+          <p>Tailored solutions for every level of the fitness hierarchy.</p>
+        </div>
+        
+        <div class="grid-3">
+          <div class="service-card">
+            <div class="service-img" style="background-image: url('img/personal_coaching.png');"></div>
+            <div class="service-body">
+              <h3>Personal Coaching</h3>
+              <p>1-on-1 intensive training programs built entirely around your biomechanics and objectives.</p>
+              <a href="#" class="service-link" data-modal-target="modal-coaching">View Details &rarr;</a>
+            </div>
+          </div>
+          
+          <div class="service-card">
+            <div class="service-img" style="background-image: url('img/group_class.png');"></div>
+            <div class="service-body">
+              <h3>High-Intensity Groups</h3>
+              <p>Small-scale classes focusing on dynamic functional movements in a highly motivated pack setting.</p>
+              <a href="#" class="service-link" data-modal-target="modal-group">View Details &rarr;</a>
+            </div>
+          </div>
+          
+          <div class="service-card">
+            <div class="service-img" style="background-image: url('img/recovery_mobility.png');"></div>
+            <div class="service-body">
+              <h3>Recovery & Mobility</h3>
+              <p>Infrared saunas, cold plunges, and targeted mobility sessions to bulletproof your joints.</p>
+              <a href="#" class="service-link" data-modal-target="modal-recovery">View Details &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="site-footer fade-in">
+      <div class="container footer-wrap">
+        <div class="footer-brand">
+          <img src="img/apexlogo.png" alt="Apex Gym Logo" />
+          <p>Forge Your Legacy.</p>
+        </div>
+        
+        <div class="footer-missions">
+          <div class="footer-block">
+            <h4>Our Mission</h4>
+            <p>To provide an elite environment free of distractions, giving our members the ultimate platform to transform their physical and mental strength.</p>
+          </div>
+          <div class="footer-block">
+            <h4>Our Vision</h4>
+            <p>To redefine the standard of human performance facilities, building a global community united by discipline and the pursuit of excellence.</p>
+          </div>
+        </div>
+        
+        <div class="footer-connect">
+          <h4>Connect</h4>
+          <p class="hoverable">apexgym@gmail.com</p>
+          <p>1-800-HOT-N-FUN</p>
+          <p>104-H Ground Floor, Five E-Com Center, Mall of Asia Complex</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="footer-bottom">
+          <p>&copy; 2026 Apex Gym. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal-overlay" id="modal-coaching">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header">
+        <h3>Personal Coaching</h3>
+        <p class="modal-subtitle">Total Biological Optimization.</p>
+      </div>
+      <div class="modal-body">
+        <p>Stop guessing. We strip your movement down to the foundation to rebuild a more efficient machine. Through comprehensive biomechanical assessments and data-driven programming, we eliminate weak links in your kinetic chain. This is 1-on-1 focus designed to turn your potential into pure, unadulterated power.</p>
+        <ul class="modal-features">
+          <li>Form-critical technical analysis.</li>
+          <li>Customized metabolic conditioning.</li>
+          <li>Direct accountability with elite-level instructors.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-group">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header">
+        <h3>High-Intensity Groups</h3>
+        <p class="modal-subtitle">The Pack Mentality.</p>
+      </div>
+      <div class="modal-body">
+        <p>Dominate the floor in a high-stakes environment where the energy is contagious. Our small-scale sessions move at a relentless pace, utilizing dynamic functional movements—kettlebells, plyometrics, and high-velocity intervals. In this setting, the collective drive of the pack pushes you beyond the limits of individual willpower.</p>
+        <ul class="modal-features">
+          <li>Capped class sizes for maximum coach interaction.</li>
+          <li>AMRAP (As Many Reps As Possible) and EMOM protocols.</li>
+          <li>Competitive leaderboard integration.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-recovery">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header">
+        <h3>Recovery & Mobility</h3>
+        <p class="modal-subtitle">Bulletproof Your Frame.</p>
+      </div>
+      <div class="modal-body">
+        <p>The predator is only as dangerous as its ability to strike. Our recovery suite is designed to down-regulate your nervous system and accelerate tissue repair. From the searing heat of infrared saunas to the system-shock of cold plunges, we provide the tools to flush toxins and bulletproof your joints against the friction of high-intensity training.</p>
+        <ul class="modal-features">
+          <li>Contrast therapy (Cold Plunge + Infrared).</li>
+          <li>Percussive therapy and myofascial release tools.</li>
+          <li>Guided mobility flows to increase active range of motion.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="modal-overlay" id="modal-join">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header">
+        <h3>Begin Your Journey</h3>
+        <p class="modal-subtitle">Secure Your Spot at Apex Gym</p>
+      </div>
+      <div class="modal-body">
+        <form class="join-form">
+          <div class="modal-form-group">
+            <label for="join-type" class="modal-form-label">Application Type</label>
+            <select id="join-type" required class="modal-form-select modal-form-select-accent">
+              <option value="trial">Free Trial (2 sessions)</option>
+              <option value="join">Monthly Membership</option>
+            </select>
+          </div>
+          
+          <div class="modal-form-grid">
+            <input type="text" placeholder="Full Name" required class="modal-form-input" />
+            <select required class="modal-form-select">
+              <option value="" disabled selected>Gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="none">Prefer not to say</option>
+            </select>
+          </div>
+          
+          <div class="modal-form-grid">
+            <input type="email" placeholder="Email Address" required class="modal-form-input" />
+            <input type="tel" placeholder="Phone Number" required class="modal-form-input" />
+          </div>
+
+          <div class="modal-form-grid">
+            <div>
+              <label class="modal-form-label">Membership Tier</label>
+              <select class="modal-form-select">
+                <option value="basic">Basic</option>
+                <option value="premium">Premium</option>
+              </select>
+            </div>
+            <div>
+              <label class="modal-form-label">Gym Experience</label>
+              <select class="modal-form-select">
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="expert">Expert</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="modal-form-group">
+            <label class="modal-form-label">Payment Method</label>
+            <select required class="modal-form-select">
+              <option value="" disabled selected>Select Payment Option</option>
+              <option value="card">Credit / Debit Card</option>
+              <option value="wallet">Banking / Digital Wallet / App</option>
+            </select>
+          </div>
+
+          <div class="modal-form-checkbox-group">
+            <input type="checkbox" id="coach-check" class="modal-form-checkbox" />
+            <label for="coach-check" class="modal-form-checkbox-label">I need a Coach <span class="modal-form-muted-text">(additional charges automatically applied)</span></label>
+          </div>
+
+          <button type="submit" class="btn-primary modal-submit-btn">Submit Application</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

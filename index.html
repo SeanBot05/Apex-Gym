@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Gym | Reach Your Peak</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar fade-in">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="img/apexlogo.png" alt="Apex Gym Logo" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="game.html">Play</a></li>
+      </ul>
+      <a href="#" class="btn-primary nav-btn-join" data-modal-target="modal-join">Join Now</a>
+    </div>
+  </nav>
+
+  <header class="hero fade-in">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Forge Your <span class="text-accent">Legacy</span></h1>
+      <p>Elite facilities. Expert coaching. An unbreakable community. Stop settling for average and start your journey with Apex Gym today.</p>
+      <div class="hero-actions">
+        <a href="#" class="btn-primary" data-modal-target="modal-join">Start Free Trial</a>
+        <a href="services.html" class="btn-secondary">Explore Services</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="section fade-in">
+    <div class="container">
+      <div class="section-title">
+        <h2>The Apex <span class="text-accent">Advantage</span></h2>
+        <p>A fitness experience designed to destroy limitations.</p>
+      </div>
+      
+      <div class="grid-3">
+        <div class="about-card">
+
+          <h3>24/7 Unrestricted Access</h3>
+          <p>Your schedule dictates your training, not the other way around. Our premium facility is accessible any time of the day or night.</p>
+        </div>
+        
+        <div class="about-card">
+
+          <h3>State-of-the-Art Arsenal</h3>
+          <p>Equipped with industry-leading commercial machines and specialized strength gear that you won't find in budget gyms.</p>
+        </div>
+        
+        <div class="about-card">
+
+          <h3>Data-Driven Coaching</h3>
+          <p>We leverage advanced biometrics and analytics to ensure every drop of sweat pushes you closer to your bespoke goals.</p>
+        </div>
+      </div>
+
+      <div class="pricing-section fade-in">
+        <div class="section-title">
+          <h2>Choose Your <span class="text-accent">Status</span></h2>
+        </div>
+        
+        <div class="grid-2 mb-30">
+          <div class="pricing-card">
+            <span class="pricing-badge">FOUNDATION</span>
+            <h3>Basic Membership</h3>
+            <div class="pricing-price">2000 ₱<span> / mo</span></div>
+            <p>Essential access for the self-motivated athlete.</p>
+            
+            <ul class="pricing-features">
+              <li><span class="text-accent">✔</span> Single-branch access</li>
+              <li><span class="text-accent">✔</span> Full equipment zones</li>
+              <li><span class="text-accent">✔</span> Standard locker rooms</li>
+              <li><span class="text-accent">✔</span> One-time "Tech & Form" orientation</li>
+            </ul>
+          </div>
+          
+          <div class="pricing-card">
+            <span class="pricing-badge badge-accent">STANDARD</span>
+            <h3>Premium Membership</h3>
+            <div class="pricing-price text-accent">3500 ₱<span> / mo</span></div>
+            <p>The Network Advantage & Advanced Training.</p>
+            
+            <ul class="pricing-features">
+              <li><span class="text-accent">✔</span> Multi-branch network access</li>
+              <li><span class="text-accent">✔</span> Advanced Performance Analytics</li>
+              <li><span class="text-accent">✔</span> Unlimited Martial Arts/Taekwondo</li>
+              <li><span class="text-accent">✔</span> 1 Guest Privilege per month</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pricing-table-wrapper">
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th>Features</th>
+                <th>Basic</th>
+                <th>Premium</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Gym Floor Access</td>
+                <td><span class="text-accent">✔</span></td>
+                <td><span class="text-accent">✔</span></td>
+              </tr>
+              <tr>
+                <td>Standard Recovery</td>
+                <td><span class="text-accent">✔</span></td>
+                <td><span class="text-accent">✔</span></td>
+              </tr>
+              <tr>
+                <td>Advanced Tech Recovery</td>
+                <td class="text-muted">✖</td>
+                <td><span class="text-accent">✔</span></td>
+              </tr>
+              <tr>
+                <td>Network Access</td>
+                <td><span class="text-accent">✔</span></td>
+                <td><span class="text-accent">✔</span></td>
+              </tr>
+              <tr>
+                <td>Performance Analytics</td>
+                <td class="text-muted">✖</td>
+                <td><span class="text-accent">✔</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services-preview" class="section fade-in bg-secondary-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our <span class="text-accent">Services</span></h2>
+        <p>A glimpse into our elite training solutions.</p>
+      </div>
+      
+      <div class="grid-3">
+        <div class="service-card">
+          <div class="service-img" style="background-image: url('img/personal_coaching.png');"></div>
+          <div class="service-body">
+            <h3>Personal Coaching</h3>
+            <p>1-on-1 intensive training programs built entirely around your biomechanics and objectives.</p>
+          </div>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-img" style="background-image: url('img/group_class.png');"></div>
+          <div class="service-body">
+            <h3>High-Intensity Groups</h3>
+            <p>Small-scale classes focusing on dynamic functional movements in a highly motivated pack setting.</p>
+          </div>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-img" style="background-image: url('img/recovery_mobility.png');"></div>
+          <div class="service-body">
+            <h3>Recovery & Mobility</h3>
+            <p>Infrared saunas, cold plunges, and targeted mobility sessions to bulletproof your joints.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center-mt">
+        <a href="services.html" class="btn-primary">Explore All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer fade-in">
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <img src="img/apexlogo.png" alt="Apex Gym Logo" />
+        <p>Forge Your Legacy.</p>
+      </div>
+      
+      <div class="footer-missions">
+        <div class="footer-block">
+          <h4>Our Mission</h4>
+          <p>To provide an elite environment free of distractions, giving our members the ultimate platform to transform their physical and mental strength.</p>
+        </div>
+        <div class="footer-block">
+          <h4>Our Vision</h4>
+          <p>To redefine the standard of human performance facilities, building a global community united by discipline and the pursuit of excellence.</p>
+        </div>
+      </div>
+      
+      <div class="footer-connect">
+        <h4>Connect</h4>
+        <p class="hoverable">apexgym@gmail.com</p>
+        <p>1-800-HOT-N-FUN</p>
+        <p>104-H Ground Floor, Five E-Com Center, Mall of Asia Complex</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Apex Gym. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="modal-join">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header">
+        <h3>Begin Your Journey</h3>
+        <p class="modal-subtitle">Secure Your Spot at Apex Gym</p>
+      </div>
+      <div class="modal-body">
+        <form class="join-form">
+          <div class="modal-form-group">
+            <label for="join-type" class="modal-form-label">Application Type</label>
+            <select id="join-type" required class="modal-form-select modal-form-select-accent">
+              <option value="trial">Free Trial (2 sessions)</option>
+              <option value="join">Monthly Membership</option>
+            </select>
+          </div>
+          
+          <div class="modal-form-grid">
+            <input type="text" placeholder="Full Name" required class="modal-form-input" />
+            <select required class="modal-form-select">
+              <option value="" disabled selected>Gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="none">Prefer not to say</option>
+            </select>
+          </div>
+          
+          <div class="modal-form-grid">
+            <input type="email" placeholder="Email Address" required class="modal-form-input" />
+            <input type="tel" placeholder="Phone Number" required class="modal-form-input" />
+          </div>
+
+          <div class="modal-form-grid">
+            <div>
+              <label class="modal-form-label">Membership Tier</label>
+              <select class="modal-form-select">
+                <option value="basic">Basic</option>
+                <option value="premium">Premium</option>
+              </select>
+            </div>
+            <div>
+              <label class="modal-form-label">Gym Experience</label>
+              <select class="modal-form-select">
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="expert">Expert</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="modal-form-group">
+            <label class="modal-form-label">Payment Method</label>
+            <select required class="modal-form-select">
+              <option value="" disabled selected>Select Payment Option</option>
+              <option value="card">Credit / Debit Card</option>
+              <option value="wallet">Banking / Digital Wallet / App</option>
+            </select>
+          </div>
+
+          <div class="modal-form-checkbox-group">
+            <input type="checkbox" id="coach-check" class="modal-form-checkbox" />
+            <label for="coach-check" class="modal-form-checkbox-label">I need a Coach <span class="modal-form-muted-text">(additional charges automatically applied)</span></label>
+          </div>
+
+          <button type="submit" class="btn-primary modal-submit-btn">Submit Application</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

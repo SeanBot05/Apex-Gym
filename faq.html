@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ | Apex Gym</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+
+  <nav class="navbar fade-in">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="img/apexlogo.png" alt="Apex Gym Logo" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="game.html">Play</a></li>
+      </ul>
+      <a href="#" class="btn-primary nav-btn-join" data-modal-target="modal-join">Join Now</a>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <section id="faq" class="section fade-in">
+      <div class="container-sm">
+        <div class="section-title">
+          <h2>Intel & <span class="text-accent">Operations</span></h2>
+          <p>Answers to ease your transition into the Apex ranks.</p>
+        </div>
+        
+        <div class="faq-list">
+          <div class="accordion-item">
+            <button class="accordion-btn">I've never been to a gym before. Will I fit in?</button>
+            <div class="accordion-content">
+              <p>Absolutely. While our standard is high, our community is forged on respect and shared effort. Every veteran was once a beginner, and our staff provides specialized onboarding protocols just for you.</p>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <button class="accordion-btn">Is there a long-term contract requirement?</button>
+            <div class="accordion-content">
+              <p>We believe in earning your loyalty every single month. We offer flexible, zero-commitment month-to-month memberships alongside discounted annual plans.</p>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <button class="accordion-btn">Can I bring a guest to train with me?</button>
+            <div class="accordion-content">
+              <p>Yes. Premium tier members receive two free guest passes per month. Additional passes can be purchased directly via our member portal app.</p>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <button class="accordion-btn">What are the peak and off-peak hours?</button>
+            <div class="accordion-content">
+              <p>Peak hours are typically 5:00 PM – 7:30 PM on weekdays. However, our intelligent layout and extensive equipment redundancy mean you rarely wait for a station, even at maximum capacity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="site-footer fade-in">
+      <div class="container footer-wrap">
+        <div class="footer-brand">
+          <img src="img/apexlogo.png" alt="Apex Gym Logo" />
+          <p>Forge Your Legacy.</p>
+        </div>
+        
+        <div class="footer-missions">
+          <div class="footer-block">
+            <h4>Our Mission</h4>
+            <p>To provide an elite environment free of distractions, giving our members the ultimate platform to transform their physical and mental strength.</p>
+          </div>
+          <div class="footer-block">
+            <h4>Our Vision</h4>
+            <p>To redefine the standard of human performance facilities, building a global community united by discipline and the pursuit of excellence.</p>
+          </div>
+        </div>
+        
+        <div class="footer-connect">
+          <h4>Connect</h4>
+          <p class="hoverable">apexgym@gmail.com</p>
+          <p>1-800-HOT-N-FUN</p>
+          <p>104-H Ground Floor, Five E-Com Center, Mall of Asia Complex</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="footer-bottom">
+          <p>&copy; 2026 Apex Gym. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+  <div class="modal-overlay" id="modal-join">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-header">
+        <h3>Begin Your Journey</h3>
+        <p class="modal-subtitle">Secure Your Spot at Apex Gym</p>
+      </div>
+      <div class="modal-body">
+        <form class="join-form">
+          <div class="modal-form-group">
+            <label for="join-type" class="modal-form-label">Application Type</label>
+            <select id="join-type" required class="modal-form-select modal-form-select-accent">
+              <option value="trial">Free Trial (2 sessions)</option>
+              <option value="join">Monthly Membership</option>
+            </select>
+          </div>
+          
+          <div class="modal-form-grid">
+            <input type="text" placeholder="Full Name" required class="modal-form-input" />
+            <select required class="modal-form-select">
+              <option value="" disabled selected>Gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="none">Prefer not to say</option>
+            </select>
+          </div>
+          
+          <div class="modal-form-grid">
+            <input type="email" placeholder="Email Address" required class="modal-form-input" />
+            <input type="tel" placeholder="Phone Number" required class="modal-form-input" />
+          </div>
+
+          <div class="modal-form-grid">
+            <div>
+              <label class="modal-form-label">Membership Tier</label>
+              <select class="modal-form-select">
+                <option value="basic">Basic</option>
+                <option value="premium">Premium</option>
+              </select>
+            </div>
+            <div>
+              <label class="modal-form-label">Gym Experience</label>
+              <select class="modal-form-select">
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="expert">Expert</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="modal-form-group">
+            <label class="modal-form-label">Payment Method</label>
+            <select required class="modal-form-select">
+              <option value="" disabled selected>Select Payment Option</option>
+              <option value="card">Credit / Debit Card</option>
+              <option value="wallet">Banking / Digital Wallet / App</option>
+            </select>
+          </div>
+
+          <div class="modal-form-checkbox-group">
+            <input type="checkbox" id="coach-check" class="modal-form-checkbox" />
+            <label for="coach-check" class="modal-form-checkbox-label">I need a Coach <span class="modal-form-muted-text">(additional charges automatically applied)</span></label>
+          </div>
+
+          <button type="submit" class="btn-primary modal-submit-btn">Submit Application</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
