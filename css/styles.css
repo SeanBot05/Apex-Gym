@@ -61,11 +61,36 @@ img { max-width: 100%; }
 }
 .nav-container { display: flex; justify-content: space-between; align-items: center; width: 100%; }
 .nav-logo img { height: 40px; }
-.nav-links { display: flex; gap: 32px; }
+.nav-links { display: flex; gap: 32px; transition: all 0.3s ease; }
 .nav-links a { font-weight: 500; font-size: 0.875rem; letter-spacing: 1px; }
 .nav-links a:hover { color: var(--accent-primary); }
+.nav-right { display: flex; align-items: center; gap: 16px; }
+.hamburger { display: none; cursor: pointer; flex-direction: column; gap: 6px; z-index: 100; }
+.bar { display: block; width: 25px; height: 3px; background-color: var(--text-white); transition: all 0.3s ease; border-radius: 2px; }
+
 @media (max-width: 768px) {
-  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .nav-btn-join { display: none; } /* Hide join button on mobile to save space, or optionally move to menu. Let's hide it for cleaner header */
+  .nav-links {
+    position: fixed;
+    top: 80px; /* matches navbar height */
+    left: -100%;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    text-align: center;
+    transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 30px 0;
+    gap: 24px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    border-bottom: 2px solid var(--accent-primary);
+  }
+  .nav-links.active { left: 0; }
+  .nav-links a { font-size: 1.25rem; }
+  .hamburger.active .bar:nth-child(1) { transform: translateY(9px) rotate(45deg); background-color: var(--accent-primary); }
+  .hamburger.active .bar:nth-child(2) { opacity: 0; }
+  .hamburger.active .bar:nth-child(3) { transform: translateY(-9px) rotate(-45deg); background-color: var(--accent-primary); }
 }
 
 
